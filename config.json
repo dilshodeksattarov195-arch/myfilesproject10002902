@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "clusterptringify",
+        "uuid": 24913670,
+        "checksum": "0rzwi"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "production"
+    }
+}
